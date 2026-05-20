@@ -1,10 +1,10 @@
 import React from "react"
-import { DemooObject} from "./components/8-Object"
+import { CallStack} from "./components/10-JavascriptEngine"
 
 const App = () => {
   return (
     <div>
-      <DemooObject/>
+      <CallStack/>
     </div>
   )
 }
